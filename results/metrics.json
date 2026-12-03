@@ -1,0 +1,10 @@
+{
+  "episodes": 5000,
+  "states_learned": 256,
+  "avg_score_last_100_train": 14.59,
+  "eval_greedy_50_games": {
+    "mean": 17.48,
+    "max": 36,
+    "min": 5
+  }
+}
