@@ -25,6 +25,26 @@ libraries.
 - **Update**: Q(s,a) += alpha * (r + gamma * max Q(s') - Q(s,a)), alpha=0.1,
   gamma=0.9.
 
+## Run the app (ready to use)
+
+Watch the trained Q-learning agent play Snake as an animated replay, pick any seed, and evaluate it over many games.
+
+```bash
+git clone https://github.com/shenoudaemad/snake-qlearning
+cd snake-qlearning
+./run_app.sh          # Windows: double-click run_app.bat
+```
+
+That creates a virtualenv, installs the requirements and starts the app. Open the printed
+address (usually http://127.0.0.1:7860) in your browser. Or do it by hand:
+
+```bash
+pip install -r requirements.txt
+python app.py
+```
+
+Needs Python 3.9+. The app is a [Gradio](https://gradio.app) UI in [`app.py`](app.py).
+
 ## Usage
 
 ```bash
